@@ -1,0 +1,53 @@
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\components\form-mock-interview.tsx
+   77:35  error  Unexpected control character(s) in regular expression: \x00  no-control-regex
+  273:20  error  'writeError' is defined but never used                       @typescript-eslint/no-unused-vars
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\components\progress-chart.tsx
+  119:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  119:59  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\components\record-answer.tsx
+    1:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-unused-vars')
+  121:6  warning  React Hook useEffect has a missing dependency: 'generateResult'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\components\ui\badge.tsx
+  36:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\components\ui\button.tsx
+  56:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\components\ui\form.tsx
+  168:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\lib\export-pdf.ts
+    4:10  error  'isNewSkillRatings' is defined but never used  @typescript-eslint/no-unused-vars
+   95:17  error  Unexpected any. Specify a different type       @typescript-eslint/no-explicit-any
+  135:21  error  Unexpected any. Specify a different type       @typescript-eslint/no-explicit-any
+  164:27  error  Unexpected any. Specify a different type       @typescript-eslint/no-explicit-any
+  190:27  error  Unexpected any. Specify a different type       @typescript-eslint/no-explicit-any
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\lib\face-monitor.ts
+  161:9  error  'score' is never reassigned. Use 'const' instead  prefer-const
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\lib\local-interviews.ts
+   65:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   76:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   80:45  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   80:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  103:66  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\routes\feedback.tsx
+  76:54  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\routes\mock-interview-page.tsx
+  1:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-unused-vars')
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\routes\mock-load-page.tsx
+  1:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-unused-vars')
+
+M:\ai-mock-interview-react-vite-typescript-january-2025-main\ai-mock-interview-react-vite-typescript-january-2025-main\src\routes\report-page.tsx
+  87:54  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+✖ 24 problems (17 errors, 7 warnings)
+  1 error and 3 warnings potentially fixable with the `--fix` option.
